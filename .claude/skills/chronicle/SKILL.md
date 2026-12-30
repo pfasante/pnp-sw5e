@@ -35,6 +35,7 @@ Die Sprecher-Tags im Transkript sind **Spielernamen**, nicht Charakternamen. Bei
 | Benjamin | Kaelum (ab Session 19 Spieler-Charakter, davor war Benjamin Spielleiter) |
 | Heike | Varnira Sesh |
 | Stefan | G4-X |
+| Marco | Dr. Rath (ab Session 20) |
 
 Bei Sessions vor Session 19 war Benjamin der Spielleiter und Ganden wurde von Andreas gespielt. Mapping bei alten Sessions entsprechend anpassen.
 
@@ -193,6 +194,7 @@ Die bestehenden Kapitel in `chronicle/04-kapitel/` können als grobe Tonalitäts
   - G4-X: mechanisch, pflichtbewusst
   - Varnira: sachlich, kompetent, vorbereitet
   - Kaelum: schweigsam, jung, brüchige Stimme bei emotionalen Auslösern; Anaxes als offene Wunde, die jederzeit aufbrechen kann; ringt um Kontrolle und scheitert manchmal; spürt Macht-Phänomene als zweite Schicht der Wirklichkeit
+  - Dr. Rath: akademisch, analytisch; steif und aufrecht; in rauer oder gefährlicher Umgebung sichtlich besorgt; meidet grobe Action und konzentriert sich aufs Retten und Heilen; hantiert mit Wristpad, medizinischer Drohne und Biochemie-Besteck
 - **Dialog-Wiederholungstics:** Innerhalb derselben Figuren-Aussage (oder über wenige aufeinanderfolgende Sätze hinweg) nicht dieselbe Phrase doppelt verwenden. *„Wir haben ein Problem, wenn er dich gegen uns benutzt — haben wir ein Problem."* → einen der beiden Teile umformulieren. Bei knappen Charakteren (Komaru, Ghalrixtho) lieber drei kurze, **unterschiedliche** Stöße als eine längere Wiederholungs-Spirale.
 - **Sinnesorgan und Wahrnehmung müssen zusammenpassen:** Wenn ein Charakter ein Geräusch wahrnimmt, sind nicht die Augen das beschreibende Organ, sondern das Gehör. Klingt trivial, rutscht aber leicht durch — besonders wenn ein Charakter-Merkmal (z.B. Ghalrixthos „rote Augen für die Dunkelheit") attraktiv klingt und in jeden Wahrnehmungskontext gepresst wird. Match Sinnesorgan zu Wahrnehmungsmodus.
 - **Atmosphäre:** Star-Wars-typisch – imperiale Bedrohung, Unterwelt-Flair, Frontier-Stimmung auf Lothal. Technische Details (Blaster, Repulsoren, Holoprojektoren) natürlich einstreuen.
