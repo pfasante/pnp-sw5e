@@ -16,6 +16,7 @@ Die Chronik hält die Ereignisse der Kampagne als Prosa-Narrative fest. Kapitel 
 | [G4-X](../../background/charaktere/g4-x.md) | Droide | Fighter L1 | Stefan |
 | [Varnira Sesh](../../background/charaktere/varnira.md) | Devaronierin | Engineer L1 | Heike |
 | [Kaelum](../../background/charaktere/kaelum.md) | Mensch | Padawan | Benjamin (ab S19) |
+| [Dr. Rath](../../background/charaktere/rath.md) | Arkanier | Scholar (Biochemist) | Marco (ab S20) |
 
 ---
 

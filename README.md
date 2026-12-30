@@ -33,6 +33,7 @@ background/
     g4-x.md                  ← Stefan (Droid Fighter)
     varnira.md               ← Heike (Devaronian Engineer)
     kaelum.md                ← Benjamin/Benni (Padawan, ab S19)
+    rath.md                  ← Marco (Arkanian Scholar, ab S20)
 
 chronicle/
   README.md                  ← Pipeline-Doku
